@@ -436,7 +436,26 @@ const products = [
   image: 'images/coronita.png',
   ingredients: [],
   extras: []
+},
+{
+  id: 'a1',
+  category: 'adicional',
+  title: 'Pollera Crispy',
+  price: 30000,
+  desc: 'Carne 140g, queso, vegetales, pollo desmechado y cebolla crispy, acompañado de papas y Coca-Cola 400ml.',
+  image: 'images/pollera-crispy.png',
+  ingredients: [
+    'Carne 140g',
+    'Queso',
+    'Vegetales',
+    'Pollo desmechado',
+    'Cebolla crispy',
+    'Papas artesanales',
+    'Coca-Cola 400ml'
+  ],
+  extras: []
 }
+
 ];
 
 const categories = [...new Set(products.map(p=>p.category))];
